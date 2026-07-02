@@ -1,0 +1,40 @@
+/* style.css — ระบบประเมินผลการปฏิบัติงานเบื้องต้น */
+body {
+  font-family: 'Sarabun', 'Tahoma', sans-serif;
+  background-color: #f4f6f9;
+  font-size: 15px;
+}
+
+/* Login */
+.login-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+}
+.login-card { width: 100%; max-width: 420px; border-radius: 12px; border: none; }
+
+/* Navbar */
+.navbar-brand { font-size: 1.1rem; }
+
+/* Table */
+.table th { font-size: 0.85rem; font-weight: 600; }
+.table td  { vertical-align: middle; }
+.fw-mono   { font-family: 'Consolas', 'Courier New', monospace; letter-spacing: 0.03em; }
+
+/* Badge */
+.badge.fs-6 { font-size: 0.85rem !important; }
+
+/* Progress bar */
+.progress { height: 8px; border-radius: 4px; }
+
+/* Card */
+.card { border-radius: 8px; border-color: #dee2e6; }
+.card-header { font-size: 0.9rem; }
+
+/* Modal */
+.modal-backdrop-custom {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1050;
+}
+.modal-box { width: 100%; max-width: 500px; border-radius: 10px; border: none; }
